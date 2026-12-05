@@ -1,0 +1,12 @@
+{
+  "name": "bora-marketing-agency",
+  "displayName": "Bora — Marketing Agency Roundtable",
+  "version": "1.0.0",
+  "description": "Interactive 24-specialist marketing agency roundtable led by Bora (Chief Strategist), combining human-like war-room debate with Digital Marketing Pro agents and scripts.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Start marketing-party-mode with Bora and the team on our launch strategy.",
+    "Put Bora, Marcus, Elena, and Dr. Aris in the room to debate our Q3 budget.",
+    "Run marketing-party-mode --squad growth to fix our acquisition funnel."
+  ]
+}
