@@ -50,32 +50,53 @@ Most marketing prompts give you one polite, middle-of-the-road memo. Real market
 
 ---
 
-## Installation
+## Installation (Multi-Platform Plugin)
 
-### Option 1: Full Antigravity Plugin (Recommended — includes all 24 agents, skill, and scripts)
+This repo ships native plugin manifests for **Google Antigravity**, **Claude Code / Cowork**, **Cursor**, **OpenAI Codex**, and **Agent Skills (`npx skills`)** so anyone can install it as a plugin once pushed to GitHub (`https://github.com/ajitsinghworks-too/bora-marketing-agency`).
 
-Copy this repository into Antigravity's global plugins folder so the skill, all `24` specialist `agents/*.md` files, and all `108` helper `scripts/` work together in every project:
+### Option 1: Google Antigravity (Recommended — full plugin with 24 agents + scripts)
 
-**Windows (PowerShell):**
+**From GitHub (once published):**
+```bash
+agy plugin install https://github.com/ajitsinghworks-too/bora-marketing-agency
+```
+
+**Or install directly from this local folder (Windows PowerShell):**
 ```powershell
 Copy-Item -Recurse -Force "e:\New Dawn\bora-marketing-agency" "$env:USERPROFILE\.gemini\config\plugins\bora-marketing-agency"
 ```
 
-**macOS / Linux:**
+**Or macOS / Linux:**
 ```bash
 cp -r ./bora-marketing-agency ~/.gemini/config/plugins/bora-marketing-agency
 ```
 
 Then start a **new conversation** in Antigravity so the plugin loads cleanly.
 
-*(Note: If you already have `digital-marketing-pro` installed under `~/.gemini/config/plugins/digital-marketing-pro`, avoid enabling two copies of the same plugin with duplicate skills/agents — keep either `bora-marketing-agency` or `digital-marketing-pro` active.)*
+*(Note: If you already have `digital-marketing-pro` installed under `~/.gemini/config/plugins/digital-marketing-pro`, avoid enabling two copies of the same agents/skill at once — keep either `bora-marketing-agency` or `digital-marketing-pro` active.)*
 
-### Option 2: Skill-Only Install (`npx skills`)
-
-```bash
-npx skills add ./bora-marketing-agency -g
+### Option 2: Claude Code & Anthropic Cowork
+Inside Claude Code:
+```text
+/plugin marketplace add ajitsinghworks-too/bora-marketing-agency
+/plugin install bora-marketing-agency@bora-marketing-agency
 ```
-*(Note: `npx skills add` installs `skills/marketing-party-mode/` into `~/.agents/skills/`. Keep the repo or plugin directory present if you also want `agents/*.md` and `scripts/*.py` available locally.)*
+Or via CLI:
+```bash
+claude plugin install bora-marketing-agency --marketplace ajitsinghworks-too/bora-marketing-agency
+```
+
+### Option 3: Cursor 2.5+
+In any Cursor Agent chat:
+```text
+/add-plugin bora-marketing-agency@https://github.com/ajitsinghworks-too/bora-marketing-agency
+```
+
+### Option 4: OpenAI Codex / Universal `npx skills`
+```bash
+npx skills add ajitsinghworks-too/bora-marketing-agency -g
+```
+*(Or locally: `npx skills add ./bora-marketing-agency -g`. Note that `npx skills add` installs `skills/marketing-party-mode/` into `~/.agents/skills/`; keep the full plugin folder if you also want `agents/*.md` and `scripts/*.py` locally.)*
 
 ---
 
@@ -123,6 +144,16 @@ When you're ready to close the meeting, just say *"wrap up"* or *"let's decide"*
 ```text
 bora-marketing-agency/
 ├── plugin.json                        # Antigravity plugin manifest
+├── gemini-extension.json              # Antigravity CLI / Gemini extension manifest
+├── .antigravity-plugin/
+│   └── plugin.json                    # Antigravity plugin directory manifest
+├── .claude-plugin/
+│   ├── plugin.json                    # Claude Code / Cowork plugin manifest
+│   └── marketplace.json               # Self-hosted Claude Code marketplace
+├── .cursor-plugin/
+│   └── plugin.json                    # Cursor 2.5+ plugin manifest
+├── .codex-plugin/
+│   └── plugin.json                    # OpenAI Codex plugin manifest
 ├── README.md                          # Documentation & setup guide
 ├── LICENSE                            # AGPL-3.0 license
 ├── .gitignore

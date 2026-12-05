@@ -1,0 +1,24 @@
+{
+  "name": "bora-marketing-agency",
+  "displayName": "Bora — Marketing Agency Roundtable",
+  "version": "1.0.0",
+  "description": "Interactive 24-specialist marketing agency roundtable led by Bora (Chief Strategist), combining human-like war-room debate with Digital Marketing Pro agents and scripts.",
+  "author": {
+    "name": "ajitsinghworks-too"
+  },
+  "publisher": "ajitsinghworks-too",
+  "homepage": "https://github.com/ajitsinghworks-too/bora-marketing-agency",
+  "repository": "https://github.com/ajitsinghworks-too/bora-marketing-agency",
+  "license": "AGPL-3.0",
+  "category": "productivity",
+  "tags": [
+    "marketing",
+    "roundtable",
+    "multi-agent",
+    "strategy",
+    "cro",
+    "seo"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/"
+}

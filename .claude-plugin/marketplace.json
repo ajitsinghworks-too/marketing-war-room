@@ -1,0 +1,19 @@
+{
+  "name": "bora-marketing-agency",
+  "owner": {
+    "name": "ajitsinghworks-too",
+    "url": "https://github.com/ajitsinghworks-too"
+  },
+  "metadata": {
+    "description": "Interactive 24-specialist marketing agency roundtable led by Bora (Chief Strategist)",
+    "version": "1.0.0",
+    "repository": "https://github.com/ajitsinghworks-too/bora-marketing-agency"
+  },
+  "plugins": [
+    {
+      "name": "bora-marketing-agency",
+      "description": "Interactive 24-specialist marketing agency roundtable led by Bora (Chief Strategist), combining human-like war-room debate with Digital Marketing Pro agents and helper scripts.",
+      "source": "./"
+    }
+  ]
+}
