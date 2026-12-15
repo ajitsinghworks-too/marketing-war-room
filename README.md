@@ -1,8 +1,8 @@
-# Bora — Marketing Agency Roundtable (`marketing-party-mode`)
+# Marketing War Room (`marketing-war-room`)
 
-An interactive, human-like **24-specialist marketing agency roundtable** led by **Bora** (Chief Strategist & Agency Lead).
+An interactive, human-like **24-specialist marketing war room** led by **Bora** (Chief Strategist & Agency Lead), backed by 24 specialist agent definitions and 108 Python audit, simulation, and execution scripts.
 
-Instead of stiff, essay-style AI answers, `marketing-party-mode` drops you into a live agency war room where 24 named marketing specialists talk, interrupt, challenge assumptions, clash over real trade-offs, and sharpen your strategy, campaigns, copy, funnels, and launches alongside you.
+Instead of stiff, essay-style AI answers, `marketing-war-room` drops you into a live agency war room where 24 named marketing specialists talk, interrupt, challenge assumptions, clash over real trade-offs, and sharpen your strategy, campaigns, copy, funnels, and launches alongside you.
 
 ---
 
@@ -52,51 +52,51 @@ Most marketing prompts give you one polite, middle-of-the-road memo. Real market
 
 ## Installation (Multi-Platform Plugin)
 
-This repo ships native plugin manifests for **Google Antigravity**, **Claude Code / Cowork**, **Cursor**, **OpenAI Codex**, and **Agent Skills (`npx skills`)** so anyone can install it as a plugin once pushed to GitHub (`https://github.com/ajitsinghworks-too/bora-marketing-agency`).
+This repo ships native plugin manifests for **Google Antigravity**, **Claude Code / Cowork**, **Cursor**, **OpenAI Codex**, and **Agent Skills (`npx skills`)**.
 
-### Option 1: Google Antigravity (Recommended — full plugin with 24 agents + scripts)
+### Option 1: Google Antigravity (Recommended — full plugin with 24 agents + 108 scripts)
 
-**From GitHub (once published):**
+**From GitHub:**
 ```bash
-agy plugin install https://github.com/ajitsinghworks-too/bora-marketing-agency
+agy plugin install https://github.com/ajitsinghworks-too/marketing-war-room
 ```
 
-**Or install directly from this local folder (Windows PowerShell):**
+**Or copy from a local clone (Windows PowerShell):**
 ```powershell
-Copy-Item -Recurse -Force "e:\New Dawn\bora-marketing-agency" "$env:USERPROFILE\.gemini\config\plugins\bora-marketing-agency"
+Copy-Item -Recurse -Force "e:\New Dawn\marketing-war-room" "$env:USERPROFILE\.gemini\config\plugins\marketing-war-room"
 ```
 
 **Or macOS / Linux:**
 ```bash
-cp -r ./bora-marketing-agency ~/.gemini/config/plugins/bora-marketing-agency
+cp -r ./marketing-war-room ~/.gemini/config/plugins/marketing-war-room
 ```
 
 Then start a **new conversation** in Antigravity so the plugin loads cleanly.
 
-*(Note: If you already have `digital-marketing-pro` installed under `~/.gemini/config/plugins/digital-marketing-pro`, avoid enabling two copies of the same agents/skill at once — keep either `bora-marketing-agency` or `digital-marketing-pro` active.)*
+*(Note: If you already have `digital-marketing-pro` installed under `~/.gemini/config/plugins/digital-marketing-pro`, avoid enabling two copies of the same agents at once — keep either `marketing-war-room` or `digital-marketing-pro` active.)*
 
 ### Option 2: Claude Code & Anthropic Cowork
 Inside Claude Code:
 ```text
-/plugin marketplace add ajitsinghworks-too/bora-marketing-agency
-/plugin install bora-marketing-agency@bora-marketing-agency
+/plugin marketplace add ajitsinghworks-too/marketing-war-room
+/plugin install marketing-war-room@marketing-war-room
 ```
 Or via CLI:
 ```bash
-claude plugin install bora-marketing-agency --marketplace ajitsinghworks-too/bora-marketing-agency
+claude plugin install marketing-war-room --marketplace ajitsinghworks-too/marketing-war-room
 ```
 
 ### Option 3: Cursor 2.5+
 In any Cursor Agent chat:
 ```text
-/add-plugin bora-marketing-agency@https://github.com/ajitsinghworks-too/bora-marketing-agency
+/add-plugin marketing-war-room@https://github.com/ajitsinghworks-too/marketing-war-room
 ```
 
 ### Option 4: OpenAI Codex / Universal `npx skills`
 ```bash
-npx skills add ajitsinghworks-too/bora-marketing-agency -g
+npx skills add ajitsinghworks-too/marketing-war-room -g
 ```
-*(Or locally: `npx skills add ./bora-marketing-agency -g`. Note that `npx skills add` installs `skills/marketing-party-mode/` into `~/.agents/skills/`; keep the full plugin folder if you also want `agents/*.md` and `scripts/*.py` locally.)*
+*(Or locally: `npx skills add ./marketing-war-room -g`. Note that `npx skills add` installs `skills/marketing-war-room/` into `~/.agents/skills/`; keep the full plugin folder if you also want `agents/*.md` and `scripts/*.py` locally.)*
 
 ---
 
@@ -104,8 +104,8 @@ npx skills add ajitsinghworks-too/bora-marketing-agency -g
 
 Trigger it in plain English — no slash command required:
 
-### Basic Roundtable (Core Squad)
-> *"Start `marketing-party-mode` with Bora and the team to plan our Q3 launch."*
+### Basic War Room (Core Squad)
+> *"Start `marketing-war-room` with Bora and the team to plan our Q3 launch."*
 
 ### Choose a Preset Squad (`--squad`)
 - `core` *(default)*: Bora, Devon, Marcus, Sienna, Claire
@@ -117,17 +117,17 @@ Trigger it in plain English — no slash command required:
 - `all`: All 24 specialists (Bora leads, spotlighting 5–6 per round)
 
 Example:
-> *"Run `marketing-party-mode --squad growth` — our organic traffic stalled and CAC jumped 30%."*
+> *"Run `marketing-war-room --squad growth` — our organic traffic stalled and CAC jumped 30%."*
 
-### Summon Specific People
-> *"Put Bora, Marcus, Elena, and Dr. Aris in `marketing-party-mode` to debate paid vs SEO budget split."*
+### Summon Specific Specialists
+> *"Put Bora, Marcus, Elena, and Dr. Aris in `marketing-war-room` to debate paid vs SEO budget split."*
 
 ### Switch Modes (`--mode session|subagent`)
-- **`session` (default):** Fast, lively inline roundtable conversation.
+- **`session` (default):** Fast, lively inline war-room conversation.
 - **`subagent`:** Dispatches dedicated subagents backed by `agents/*.md` and `scripts/*.py` for deep research or audits, then brings their findings back into the live debate.
 
 Example:
-> *"Run `marketing-party-mode --mode subagent` on our landing page conversion drop."*
+> *"Run `marketing-war-room --mode subagent` on our landing page conversion drop."*
 
 ### Brand Context (Optional)
 If you use a brand profile at `~/.claude-marketing/brands/_active-brand.json` (or `.agents/product-marketing.md` in your workspace), the team automatically loads your brand voice, ICP, budget ceiling, channels, and compliance rules before speaking.
@@ -142,7 +142,7 @@ When you're ready to close the meeting, just say *"wrap up"* or *"let's decide"*
 ## Repository Structure
 
 ```text
-bora-marketing-agency/
+marketing-war-room/
 ├── plugin.json                        # Antigravity plugin manifest
 ├── gemini-extension.json              # Antigravity CLI / Gemini extension manifest
 ├── .antigravity-plugin/
@@ -160,8 +160,8 @@ bora-marketing-agency/
 ├── assets/
 │   └── icon.png                       # Plugin icon
 ├── skills/
-│   └── marketing-party-mode/
-│       └── SKILL.md                   # Roundtable orchestrator & 24-persona guide
+│   └── marketing-war-room/
+│       └── SKILL.md                   # War-room orchestrator & 24-persona guide
 ├── agents/                            # 24 specialist agent definitions (*.md)
 ├── scripts/                           # 108 Python helper scripts & JSON specs
 └── workflows/

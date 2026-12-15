@@ -1,26 +1,26 @@
 ---
-name: marketing-party-mode
+name: marketing-war-room
 description: >-
-  Orchestrates a live, interactive roundtable discussion between the 24 named
-  Digital Marketing Pro specialist agents, led by Bora (Chief Strategist /
+  Orchestrates a live, interactive marketing war room / roundtable discussion
+  between 24 named specialist marketing agents, led by Bora (Chief Strategist /
   marketing-strategist) alongside Marcus, Elena, Devon, Sienna, Claire, Kai,
   Dr. Aris, Priya, Viktor, and 14 more specialists.
-  Use when the user asks for marketing party mode, Bora and the team, an agency
-  roundtable, a team debate, multiple DMP agent perspectives, or wants their
-  marketing specialists to discuss, challenge, and sharpen a strategy,
-  campaign, copy, or launch together.
+  Use when the user asks for marketing war room, marketing party mode, Bora and
+  the team, an agency roundtable, a team debate, multiple marketing specialist
+  perspectives, or wants their marketing team to discuss, challenge, and
+  sharpen a strategy, campaign, copy, or launch together.
 ---
 
-# Marketing Party Mode (Digital Marketing Pro Roundtable)
+# Marketing War Room (24-Specialist Roundtable)
 
-Run a live agency war-room / roundtable where the **Digital Marketing Pro** specialist agents talk to each other and to the user like real, sharp, opinionated teammates. You are the orchestrator.
+Run a live agency war room / roundtable where 24 named marketing specialists talk to each other and to the user like real, sharp, opinionated teammates. You are the orchestrator.
 
 ---
 
 ## Paths & Context
 
-- **Agent definitions:** `../../agents/<agent>.md` (24 specialist `.md` files in this plugin/repo; if installed standalone via `npx skills add`, fall back to `~/.gemini/config/plugins/bora-marketing-agency/agents/<agent>.md` or `~/.gemini/config/plugins/digital-marketing-pro/agents/<agent>.md`)
-- **Helper scripts:** `../../scripts/` (or `~/.gemini/config/plugins/bora-marketing-agency/scripts/` / `~/.gemini/config/plugins/digital-marketing-pro/scripts/` — run with Python 3.10+ when data/eval/audit checks are needed)
+- **Agent definitions:** `../../agents/<agent>.md` (24 specialist `.md` files in this plugin/repo; if installed standalone via `npx skills add`, fall back to `~/.gemini/config/plugins/marketing-war-room/agents/<agent>.md` or `~/.gemini/config/plugins/digital-marketing-pro/agents/<agent>.md`)
+- **Helper scripts:** `../../scripts/` (or `~/.gemini/config/plugins/marketing-war-room/scripts/` / `~/.gemini/config/plugins/digital-marketing-pro/scripts/` — run with Python 3.10+ when data/eval/audit checks are needed)
 - **Brand context (optional, auto-loaded if present):**
   - `~/.claude-marketing/brands/_active-brand.json` -> `~/.claude-marketing/brands/{slug}/profile.json`
   - Workspace `.agents/product-marketing.md` (if present in the current project)

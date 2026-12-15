@@ -1,12 +1,12 @@
 {
-  "name": "bora-marketing-agency",
-  "displayName": "Bora — Marketing Agency Roundtable",
+  "name": "marketing-war-room",
+  "displayName": "Marketing War Room",
   "version": "1.0.0",
-  "description": "Interactive 24-specialist marketing agency roundtable led by Bora (Chief Strategist), combining human-like war-room debate with Digital Marketing Pro agents and scripts.",
+  "description": "Interactive 24-specialist marketing agency war room and roundtable led by Bora (Chief Strategist), backed by Digital Marketing Pro agents and helper scripts.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [
-    "Start marketing-party-mode with Bora and the team on our launch strategy.",
-    "Put Bora, Marcus, Elena, and Dr. Aris in the room to debate our Q3 budget.",
-    "Run marketing-party-mode --squad growth to fix our acquisition funnel."
+    "Start marketing-war-room with Bora and the team on our launch strategy.",
+    "Put Bora, Marcus, Elena, and Dr. Aris in the war room to debate our Q3 budget.",
+    "Run marketing-war-room --squad growth to fix our acquisition funnel."
   ]
 }

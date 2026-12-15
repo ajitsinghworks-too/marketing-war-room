@@ -1,27 +1,27 @@
 {
-  "name": "bora-marketing-agency",
+  "name": "marketing-war-room",
   "version": "1.0.0",
-  "description": "Interactive 24-specialist marketing agency roundtable led by Bora (Chief Strategist), combining human-like war-room debate with Digital Marketing Pro agents and scripts.",
+  "description": "Interactive 24-specialist marketing agency war room and roundtable led by Bora (Chief Strategist), backed by Digital Marketing Pro agents and helper scripts.",
   "author": {
     "name": "ajitsinghworks-too",
     "url": "https://github.com/ajitsinghworks-too"
   },
-  "homepage": "https://github.com/ajitsinghworks-too/bora-marketing-agency",
-  "repository": "https://github.com/ajitsinghworks-too/bora-marketing-agency",
+  "homepage": "https://github.com/ajitsinghworks-too/marketing-war-room",
+  "repository": "https://github.com/ajitsinghworks-too/marketing-war-room",
   "license": "AGPL-3.0",
   "skills": "./skills/",
   "interface": {
-    "displayName": "Bora — Marketing Agency Roundtable",
-    "shortDescription": "Interactive 24-specialist marketing agency roundtable led by Bora (Chief Strategist).",
+    "displayName": "Marketing War Room",
+    "shortDescription": "Interactive 24-specialist marketing agency war room and roundtable led by Bora (Chief Strategist).",
     "category": "Productivity",
     "capabilities": [
       "Read",
       "Write"
     ],
     "defaultPrompt": [
-      "Start marketing-party-mode with Bora and the team on our launch strategy.",
-      "Put Bora, Marcus, Elena, and Dr. Aris in the room to debate our Q3 budget.",
-      "Run marketing-party-mode --squad growth to fix our acquisition funnel."
+      "Start marketing-war-room with Bora and the team on our launch strategy.",
+      "Put Bora, Marcus, Elena, and Dr. Aris in the war room to debate our Q3 budget.",
+      "Run marketing-war-room --squad growth to fix our acquisition funnel."
     ]
   }
 }

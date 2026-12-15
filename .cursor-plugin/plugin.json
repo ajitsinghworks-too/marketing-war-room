@@ -1,18 +1,19 @@
 {
-  "name": "bora-marketing-agency",
-  "displayName": "Bora — Marketing Agency Roundtable",
+  "name": "marketing-war-room",
+  "displayName": "Marketing War Room",
   "version": "1.0.0",
-  "description": "Interactive 24-specialist marketing agency roundtable led by Bora (Chief Strategist), combining human-like war-room debate with Digital Marketing Pro agents and scripts.",
+  "description": "Interactive 24-specialist marketing agency war room and roundtable led by Bora (Chief Strategist), backed by Digital Marketing Pro agents and helper scripts.",
   "author": {
     "name": "ajitsinghworks-too"
   },
   "publisher": "ajitsinghworks-too",
-  "homepage": "https://github.com/ajitsinghworks-too/bora-marketing-agency",
-  "repository": "https://github.com/ajitsinghworks-too/bora-marketing-agency",
+  "homepage": "https://github.com/ajitsinghworks-too/marketing-war-room",
+  "repository": "https://github.com/ajitsinghworks-too/marketing-war-room",
   "license": "AGPL-3.0",
   "category": "productivity",
   "tags": [
     "marketing",
+    "war-room",
     "roundtable",
     "multi-agent",
     "strategy",

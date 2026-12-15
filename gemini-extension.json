@@ -1,6 +1,6 @@
 {
-  "name": "bora-marketing-agency",
+  "name": "marketing-war-room",
   "version": "1.0.0",
-  "description": "Interactive 24-specialist marketing agency roundtable led by Bora (Chief Strategist), combining human-like war-room debate with Digital Marketing Pro agents and scripts.",
+  "description": "Interactive 24-specialist marketing agency war room and roundtable led by Bora (Chief Strategist), backed by Digital Marketing Pro agents and helper scripts.",
   "excludeTools": []
 }
