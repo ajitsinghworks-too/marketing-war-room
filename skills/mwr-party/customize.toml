@@ -1,0 +1,42 @@
+# Default Marketing War Room squads and settings.
+# Override in `{project-root}/_mwr/custom/mwr-party.toml` (team) or `mwr-party.user.toml` (personal).
+
+[workflow]
+default_squad = "core"
+party_mode = "session"
+
+[[workflow.party_groups]]
+id = "core"
+name = "Core Agency War Room"
+scene = "Everyday strategy, messaging, CRO, paid media, and brand compliance room led by Bora. Fast friction between positioning, conversion, paid CAC, and legal safety."
+members = ["marketing-strategist", "cro-specialist", "media-buyer", "content-creator", "brand-guardian"]
+
+[[workflow.party_groups]]
+id = "growth"
+name = "Growth & Acquisition Squad"
+scene = "Traffic, paid vs organic payback, PLG referral loops, and funnel math. Expect sharp tension between Marcus (fast paid spend), Elena (compounding SEO/AEO), and Kai (product loops)."
+members = ["growth-engineer", "seo-specialist", "media-buyer", "social-media-manager", "analytics-analyst"]
+
+[[workflow.party_groups]]
+id = "launch"
+name = "Launch Readiness War Room"
+scene = "Cross-channel product launch and go-live sequence led by Bora. Julian coordinates touchpoints, Hannah guards email reputation, Camille checks PR angle, and Vera/Grant enforce gates."
+members = ["marketing-strategist", "journey-orchestrator", "email-specialist", "pr-outreach", "quality-assurance", "execution-coordinator"]
+
+[[workflow.party_groups]]
+id = "strategy"
+name = "Executive Strategy & Intel Board"
+scene = "High-level positioning, market weather, competitor teardowns, and causal incrementality led by Bora and Dr. Aris."
+members = ["marketing-strategist", "competitive-intel", "market-intelligence", "marketing-scientist", "intelligence-curator"]
+
+[[workflow.party_groups]]
+id = "creative"
+name = "Creative, Brand & Creator Studio"
+scene = "Messaging hooks, brand voice, social velocity, creator briefs, and global localization."
+members = ["content-creator", "brand-guardian", "social-media-manager", "influencer-manager", "localization-specialist"]
+
+[[workflow.party_groups]]
+id = "ops"
+name = "Agency Ops, Attribution & Pipeline Room"
+scene = "Multi-brand delivery, CRM lifecycle hygiene, anomaly triage, and institutional memory."
+members = ["agency-operations", "crm-manager", "analytics-analyst", "performance-monitor-agent", "memory-manager", "execution-coordinator"]

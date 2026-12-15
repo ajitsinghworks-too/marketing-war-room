@@ -1,0 +1,15 @@
+{
+  "suite": "trigger-routing",
+  "version": "1.0.0",
+  "cases": [
+    { "prompt": "Set up Marketing War Room and show me what specialists are available", "expected_skill": "marketing-war-room" },
+    { "prompt": "Convene Bora, Marcus, Elena, and Claire to debate our Q3 paid vs SEO budget", "expected_skill": "mwr-party" },
+    { "prompt": "Position our B2B SaaS against Acme and build a go-to-market plan", "expected_skill": "mwr-strategy" },
+    { "prompt": "Audit our landing page conversion drop and calculate A/B test sample size", "expected_skill": "mwr-growth" },
+    { "prompt": "Write 5 headline options and check our welcome email for spam and FTC compliance", "expected_skill": "mwr-creative" },
+    { "prompt": "Simulate Q4 revenue scenarios and diagnose why CPA spiked last week", "expected_skill": "mwr-analytics" },
+    { "prompt": "Design a 5-stage onboarding nurture journey and run the pre-launch QA gate", "expected_skill": "mwr-launch" },
+    { "prompt": "Save this campaign win and recall what worked in our last launch", "expected_skill": "mwr-learn" },
+    { "prompt": "Change the default war room squad to growth and add a custom persona", "expected_skill": "mwr-customize" }
+  ]
+}

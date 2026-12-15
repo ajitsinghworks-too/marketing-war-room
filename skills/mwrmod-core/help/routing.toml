@@ -1,0 +1,63 @@
+[module]
+role = "Master Marketing War Room advisor, brand/workspace router, and 24-specialist agency suite."
+not_for = "Unverified fake metrics or unapproved live external writes."
+rules = [
+  "Obey `mwrmod-core/rules/mwr-constitution.md` on every answer.",
+  "Auto-load active brand context (`~/.claude-marketing/brands/_active-brand.json` or `.agents/product-marketing.md`) when present; never block ad-hoc requests if missing.",
+  "Run specialist Python helpers in `scripts/` when deterministic scoring, math, or audits apply.",
+  "Never execute live external writes (ads, email sends, CMS publish, CRM sync) without explicit typed human approval.",
+]
+
+[[routes]]
+kind = "entry"
+when = "First-time setup, check capabilities, switch active brand/mode, or ask what Marketing War Room can do"
+recommend = "marketing-war-room"
+why = "Initializes optional `_mwr/` config, resolves active brand context, and maps installed war-room skills."
+
+[[routes]]
+kind = "entry"
+when = "Multi-specialist debate, roundtable, war room, Bora and the team, or conflicting perspectives on a campaign, budget, or launch"
+recommend = "mwr-party"
+why = "Convenes Bora (Chief Strategist) and named DMP specialists in a human-like interactive war room."
+
+[[routes]]
+kind = "specialist"
+when = "Go-to-market strategy, positioning, ICP, competitive teardown, pricing tiers, or macro market shifts"
+recommend = "mwr-strategy"
+why = "Activates Bora, Viktor, Tessa, and Dr. Aris with competitive/narrative/strategy scripts."
+
+[[routes]]
+kind = "specialist"
+when = "SEO, AEO/GEO AI visibility, paid ads (Google/Meta/LinkedIn/TikTok), landing page CRO, A/B testing, or PLG viral/referral loops"
+recommend = "mwr-growth"
+why = "Activates Marcus, Elena, Devon, and Kai with audit, sample-size, budget-optimizer, and loop scripts."
+
+[[routes]]
+kind = "specialist"
+when = "Copywriting, headlines, email sequences, social posts, influencer briefs, PR pitches, localization, or brand-voice/compliance review"
+recommend = "mwr-creative"
+why = "Activates Sienna, Claire, Hannah, Zoe, Mateo, Camille, and Kenji with voice, AI-tell, and claim-verifier scripts."
+
+[[routes]]
+kind = "specialist"
+when = "Attribution, MMM, incrementality, KPI trees, revenue forecasting, Monte Carlo simulation, or live anomaly diagnosis"
+recommend = "mwr-analytics"
+why = "Activates Dr. Aris, Priya, and Rohan with ROI, significance, simulation, and health-monitor scripts."
+
+[[routes]]
+kind = "specialist"
+when = "Cross-channel customer journeys, CRM pipeline sync, pre-publish QA gates, or approval-gated campaign launch execution"
+recommend = "mwr-launch"
+why = "Activates Julian, Omar, Vera, Grant, and Nadia with journey-engine, eval-runner, and approval-manager scripts."
+
+[[routes]]
+kind = "entry"
+when = "Save campaign learnings, log insights, recall past playbooks, or manage persistent marketing memory"
+recommend = "mwr-learn"
+why = "Activates Maya and Leo with intelligence-graph, memory-manager, and PARA memory workflows."
+
+[[routes]]
+kind = "entry"
+when = "Customize default squad, war-room mode (`session` vs `subagent`), team personas, or custom party groups"
+recommend = "mwr-customize"
+why = "Safely writes `_mwr/custom/*.toml` overrides without modifying shipped plugin files."

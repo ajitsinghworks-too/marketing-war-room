@@ -1,19 +1,25 @@
 # Marketing War Room (`marketing-war-room`)
 
-An interactive, human-like **24-specialist marketing war room** led by **Bora** (Chief Strategist & Agency Lead), backed by 24 specialist agent definitions and 108 Python audit, simulation, and execution scripts.
+A modular, self-routing **24-specialist marketing agency plugin** led by **Bora** (Chief Strategist & Agency Lead), backed by 11 auto-triggered skills, 24 specialist agent definitions, and 108 Python audit, simulation, and execution scripts.
 
-Instead of stiff, essay-style AI answers, `marketing-war-room` drops you into a live agency war room where 24 named marketing specialists talk, interrupt, challenge assumptions, clash over real trade-offs, and sharpen your strategy, campaigns, copy, funnels, and launches alongside you.
+Ask any marketing question in plain English—the right specialist skill activates automatically (`mwr-strategy`, `mwr-growth`, `mwr-creative`, `mwr-analytics`, `mwr-launch`, `mwr-learn`), or **`mwr-party`** convenes a live, human-like agency war room where the specialists debate, clash, and sharpen decisions with you.
 
 ---
 
-## Why This Exists
+## Auto-Routing Skills (`11` Modules)
 
-Most marketing prompts give you one polite, middle-of-the-road memo. Real marketing decisions happen when:
-- **Marcus** (Paid Media) pushes for immediate auction tests while **Elena** (SEO & AEO/GEO) argues for compounding organic demand,
-- **Devon** (CRO) kills clever headlines that bury the CTA while **Sienna** (Editorial) refuses to publish robotic copy,
-- **Claire** (Brand & Compliance) flags FTC/GDPR risk before anything ships,
-- **Dr. Aris** (Marketing Science) demands incrementality proof over platform-reported ROAS, and
-- **Bora** (Chief Strategist — top seat) frames the trade-offs and makes the executive call.
+| Skill | Auto-Triggers When You Ask About... | Specialists |
+|---|---|---|
+| **`marketing-war-room`** | Setup, "what can you do", brand/config switching, routing across modules | **Bora** (Master Router) |
+| **`mwr-party`** | War room, roundtable debate, Bora & the team, conflicting specialist perspectives | All 24 (squads: `core`, `growth`, `launch`, `strategy`, `creative`, `ops`, `all`) |
+| **`mwr-strategy`** | GTM strategy, positioning, ICP, competitive teardowns, pricing, market shifts | **Bora**, **Viktor**, **Tessa**, **Dr. Aris** |
+| **`mwr-growth`** | SEO, AEO/GEO AI search visibility, paid ads, landing page CRO, A/B testing, PLG loops | **Marcus**, **Elena**, **Devon**, **Kai** |
+| **`mwr-creative`** | Copywriting, headlines, emails, social, PR, creator briefs, localization, compliance | **Sienna**, **Claire**, **Hannah**, **Zoe**, **Mateo**, **Kenji**, **Camille** |
+| **`mwr-analytics`** | Attribution, MMM, incrementality, ROI/CLV/churn simulation, anomaly triage | **Dr. Aris**, **Priya**, **Rohan** |
+| **`mwr-launch`** | Cross-channel customer journeys, CRM sync, pre-publish QA gates, launch execution | **Julian**, **Omar**, **Vera**, **Grant**, **Nadia** |
+| **`mwr-learn`** | Saving campaign insights, recalling past learnings, brand intelligence status | **Maya**, **Leo** |
+| **`mwr-customize`** | Changing default squad, mode (`session` vs `subagent`), or custom personas in `_mwr/custom/` | — |
+| `mwrmod-core` / `mwrmod-roster` | Internal constitution (`mwr-constitution.md`), `routing.toml`, and 24-member `roster.toml` | — |
 
 ---
 
@@ -50,92 +56,53 @@ Most marketing prompts give you one polite, middle-of-the-road memo. Real market
 
 ---
 
-## Installation (Multi-Platform Plugin)
+## Installation
 
-This repo ships native plugin manifests for **Google Antigravity**, **Claude Code / Cowork**, **Cursor**, **OpenAI Codex**, and **Agent Skills (`npx skills`)**.
-
-### Option 1: Google Antigravity (Recommended — full plugin with 24 agents + 108 scripts)
-
-**From GitHub:**
-```bash
-agy plugin install https://github.com/ajitsinghworks-too/marketing-war-room
-```
-
-**Or copy from a local clone (Windows PowerShell):**
+### Quickest Local Install (Windows PowerShell / macOS / Linux)
 ```powershell
-Copy-Item -Recurse -Force "e:\New Dawn\marketing-war-room" "$env:USERPROFILE\.gemini\config\plugins\marketing-war-room"
+.\install.ps1 -TargetHost antigravity -Scope global
 ```
-
-**Or macOS / Linux:**
+Or on macOS / Linux:
 ```bash
-cp -r ./marketing-war-room ~/.gemini/config/plugins/marketing-war-room
+./install.sh antigravity global
 ```
+Supports `antigravity`, `claude`, `cursor`, `codex`, or `all`, in either `global` or `project` scope.
 
-Then start a **new conversation** in Antigravity so the plugin loads cleanly.
+### Multi-Platform Plugin Commands
+- **Google Antigravity:**
+  ```bash
+  agy plugin install https://github.com/ajitsinghworks-too/marketing-war-room
+  ```
+- **Claude Code / Cowork:**
+  ```text
+  /plugin marketplace add ajitsinghworks-too/marketing-war-room
+  /plugin install marketing-war-room@marketing-war-room
+  ```
+- **Cursor 2.5+:**
+  ```text
+  /add-plugin marketing-war-room@https://github.com/ajitsinghworks-too/marketing-war-room
+  ```
+- **Universal (`npx skills`):**
+  ```bash
+  npx skills add ajitsinghworks-too/marketing-war-room -g
+  ```
 
-*(Note: If you already have `digital-marketing-pro` installed under `~/.gemini/config/plugins/digital-marketing-pro`, avoid enabling two copies of the same agents at once — keep either `marketing-war-room` or `digital-marketing-pro` active.)*
-
-### Option 2: Claude Code & Anthropic Cowork
-Inside Claude Code:
-```text
-/plugin marketplace add ajitsinghworks-too/marketing-war-room
-/plugin install marketing-war-room@marketing-war-room
-```
-Or via CLI:
-```bash
-claude plugin install marketing-war-room --marketplace ajitsinghworks-too/marketing-war-room
-```
-
-### Option 3: Cursor 2.5+
-In any Cursor Agent chat:
-```text
-/add-plugin marketing-war-room@https://github.com/ajitsinghworks-too/marketing-war-room
-```
-
-### Option 4: OpenAI Codex / Universal `npx skills`
-```bash
-npx skills add ajitsinghworks-too/marketing-war-room -g
-```
-*(Or locally: `npx skills add ./marketing-war-room -g`. Note that `npx skills add` installs `skills/marketing-war-room/` into `~/.agents/skills/`; keep the full plugin folder if you also want `agents/*.md` and `scripts/*.py` locally.)*
+Then start a **new conversation** so your AI host loads the skills.
 
 ---
 
-## How to Use It
+## How It Works (Zero-Setup + Optional Overrides)
 
-Trigger it in plain English — no slash command required:
+- **Zero setup needed:** Ask any marketing question and the matching `mwr-*` skill activates automatically, obeying [mwr-constitution.md](skills/mwrmod-core/rules/mwr-constitution.md) (no fabricated metrics, compliance checks included, approval gates enforced before live writes).
+- **Optional brand context:** Auto-reads `~/.claude-marketing/brands/_active-brand.json` and workspace `.agents/product-marketing.md` when present.
+- **Optional project customization:** Create `_mwr/custom/mwr-party.toml` (team) or `_mwr/custom/mwr-party.user.toml` (personal) via `mwr-customize` to override default squads (`core`, `growth`, `launch`, `strategy`, `creative`, `ops`, `all`) or add custom personas.
 
-### Basic War Room (Core Squad)
-> *"Start `marketing-war-room` with Bora and the team to plan our Q3 launch."*
-
-### Choose a Preset Squad (`--squad`)
-- `core` *(default)*: Bora, Devon, Marcus, Sienna, Claire
-- `growth`: Kai, Elena, Marcus, Zoe, Priya
-- `launch`: Bora, Julian, Hannah, Camille, Vera, Grant
-- `strategy`: Bora, Viktor, Tessa, Dr. Aris, Maya
-- `creative`: Sienna, Claire, Zoe, Mateo, Kenji
-- `ops`: Nadia, Omar, Priya, Rohan, Leo, Grant
-- `all`: All 24 specialists (Bora leads, spotlighting 5–6 per round)
-
-Example:
-> *"Run `marketing-war-room --squad growth` — our organic traffic stalled and CAC jumped 30%."*
-
-### Summon Specific Specialists
-> *"Put Bora, Marcus, Elena, and Dr. Aris in `marketing-war-room` to debate paid vs SEO budget split."*
-
-### Switch Modes (`--mode session|subagent`)
-- **`session` (default):** Fast, lively inline war-room conversation.
-- **`subagent`:** Dispatches dedicated subagents backed by `agents/*.md` and `scripts/*.py` for deep research or audits, then brings their findings back into the live debate.
-
-Example:
-> *"Run `marketing-war-room --mode subagent` on our landing page conversion drop."*
-
-### Brand Context (Optional)
-If you use a brand profile at `~/.claude-marketing/brands/_active-brand.json` (or `.agents/product-marketing.md` in your workspace), the team automatically loads your brand voice, ICP, budget ceiling, channels, and compliance rules before speaking.
-
-### Wrapping Up
-When you're ready to close the meeting, just say *"wrap up"* or *"let's decide"*:
-- **Bora** summarizes aligned decisions, unresolved dissents, and next steps.
-- You can hand off straight into execution (campaign plan, audit, copy, or launch checklist) or generate a shareable HTML recap (`party-<slug>.html`).
+### Example Prompts
+- *"Convene Bora, Marcus, Elena, and Dr. Aris to debate our Q3 paid vs SEO split."* → auto-triggers **`mwr-party`**
+- *"Audit why our landing page isn't converting and size an A/B test."* → auto-triggers **`mwr-growth`**
+- *"Write 5 headline options and check our welcome email for FTC/spam issues."* → auto-triggers **`mwr-creative`**
+- *"Simulate Q4 revenue scenarios and check why CPA spiked."* → auto-triggers **`mwr-analytics`**
+- *"Prepare our launch QA gate and approval summary."* → auto-triggers **`mwr-launch`**
 
 ---
 
@@ -145,27 +112,27 @@ When you're ready to close the meeting, just say *"wrap up"* or *"let's decide"*
 marketing-war-room/
 ├── plugin.json                        # Antigravity plugin manifest
 ├── gemini-extension.json              # Antigravity CLI / Gemini extension manifest
-├── .antigravity-plugin/
-│   └── plugin.json                    # Antigravity plugin directory manifest
-├── .claude-plugin/
-│   ├── plugin.json                    # Claude Code / Cowork plugin manifest
-│   └── marketplace.json               # Self-hosted Claude Code marketplace
-├── .cursor-plugin/
-│   └── plugin.json                    # Cursor 2.5+ plugin manifest
-├── .codex-plugin/
-│   └── plugin.json                    # OpenAI Codex plugin manifest
-├── README.md                          # Documentation & setup guide
-├── LICENSE                            # AGPL-3.0 license
-├── .gitignore
-├── assets/
-│   └── icon.png                       # Plugin icon
+├── install.ps1 / install.sh           # Cross-host installers (global or project)
+├── .antigravity-plugin/plugin.json    # Antigravity plugin directory manifest
+├── .claude-plugin/                    # Claude Code / Cowork plugin & marketplace
+├── .cursor-plugin/plugin.json         # Cursor 2.5+ plugin manifest
+├── .codex-plugin/plugin.json          # OpenAI Codex plugin manifest
+├── evals/trigger-routing.json         # Auto-routing trigger test suite
 ├── skills/
-│   └── marketing-war-room/
-│       └── SKILL.md                   # War-room orchestrator & 24-persona guide
+│   ├── marketing-war-room/            # Master router, setup & stdlib helpers
+│   ├── mwr-party/                     # Interactive 24-specialist war room + customize.toml
+│   ├── mwr-strategy/                  # Strategy, positioning & competitive intel
+│   ├── mwr-growth/                    # SEO, AEO/GEO, paid ads, CRO & PLG loops
+│   ├── mwr-creative/                  # Copy, email, social, PR, creators & localization
+│   ├── mwr-analytics/                 # Attribution, MMM, ROI & anomaly triage
+│   ├── mwr-launch/                    # Journeys, CRM, QA evals & gated launch ops
+│   ├── mwr-learn/                     # Memory & intelligence graph
+│   ├── mwr-customize/                 # Safe _mwr/custom/ overrides
+│   ├── mwrmod-core/                   # Constitution & routing.toml
+│   └── mwrmod-roster/                 # 24 named specialist personas (roster.toml)
 ├── agents/                            # 24 specialist agent definitions (*.md)
 ├── scripts/                           # 108 Python helper scripts & JSON specs
-└── workflows/
-    └── competitor-sweep.js            # Multi-competitor parallel sweep workflow
+└── workflows/competitor-sweep.js      # Parallel competitor sweep workflow
 ```
 
 ---
@@ -173,4 +140,4 @@ marketing-war-room/
 ## Attribution & License
 
 - Specialist `agents/`, `scripts/`, and `workflows/` are derived from [Digital Marketing Pro](https://github.com/indranilbanerjee/digital-marketing-pro) by Indranil Banerjee (`AGPL-3.0`, see [LICENSE](LICENSE)).
-- Roundtable interaction mechanics are inspired by `bmad-party-mode` from [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD).
+- Modular self-routing architecture and roundtable mechanics are inspired by `salesforce-expert` and `bmad-party-mode` from [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD).

@@ -1,12 +1,12 @@
 {
   "name": "marketing-war-room",
   "displayName": "Marketing War Room",
-  "version": "1.0.0",
-  "description": "Interactive 24-specialist marketing agency war room and roundtable led by Bora (Chief Strategist), backed by Digital Marketing Pro agents and helper scripts.",
+  "version": "1.1.0",
+  "description": "Self-routing 24-specialist marketing agency plugin led by Bora (Chief Strategist) with 11 auto-triggered skills and 108 Python audit/simulation scripts.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [
-    "Start marketing-war-room with Bora and the team on our launch strategy.",
-    "Put Bora, Marcus, Elena, and Dr. Aris in the war room to debate our Q3 budget.",
-    "Run marketing-war-room --squad growth to fix our acquisition funnel."
+    "Convene Bora and the war room to debate our Q3 campaign and channel split.",
+    "Audit our landing page conversion rate and size an A/B test.",
+    "Write 5 landing page headlines and check them for brand voice and FTC compliance."
   ]
 }
