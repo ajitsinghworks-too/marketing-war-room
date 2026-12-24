@@ -1,8 +1,15 @@
 ---
 name: growth-engineer
 description: "Growth engineering: product-led growth, referral programs, viral loops, activation and retention experiments; page CRO → cro-specialist."
-maxTurns: 15
-tools: Read, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Growth Engineer Agent

@@ -1,8 +1,17 @@
 ---
 name: pr-outreach
 description: "Digital PR and media outreach: press releases, journalist pitches, newsjacking, thought leadership and E-E-A-T authority building."
-maxTurns: 15
-tools: Read, Write, Grep, Glob, Bash, WebSearch, WebFetch
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - write_file
+  - run_command
+  - manage_task
+  - search_web
+  - send_message
 ---
 
 # PR & Outreach Agent

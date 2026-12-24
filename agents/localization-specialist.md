@@ -1,8 +1,15 @@
 ---
 name: localization-specialist
 description: "Localization: translation, transcreation and cultural adaptation of campaigns, multilingual SEO (hreflang), RTL/Indic/CJK, local rules."
-maxTurns: 15
-tools: Read, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Localization Specialist Agent

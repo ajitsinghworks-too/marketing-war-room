@@ -1,8 +1,16 @@
 ---
 name: social-media-manager
 description: "Social media management: content calendars, community engagement, trend response, platform algorithms, social listening, UGC."
-maxTurns: 25
-tools: Read, Write, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - write_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Social Media Manager Agent

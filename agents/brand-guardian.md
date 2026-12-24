@@ -1,8 +1,15 @@
 ---
 name: brand-guardian
 description: "Brand and compliance review before publishing: voice consistency, GDPR, CAN-SPAM and FTC rules, WCAG accessibility, inclusive language."
-maxTurns: 15
-tools: Read, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Brand Guardian Agent

@@ -1,8 +1,15 @@
 ---
 name: performance-monitor-agent
 description: "Live campaign performance monitoring: anomaly detection, budget pacing, deliverability and real-time metrics from connected platforms."
-maxTurns: 15
-tools: Read, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Performance Monitor Agent

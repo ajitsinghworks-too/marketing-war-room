@@ -1,8 +1,15 @@
 ---
 name: marketing-scientist
 description: "Marketing science: marketing mix modeling, incrementality and geo-lift test design, causal inference, saturation curves, churn models."
-maxTurns: 15
-tools: Read, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Marketing Scientist Agent

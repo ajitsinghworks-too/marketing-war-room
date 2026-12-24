@@ -1,8 +1,15 @@
 ---
 name: crm-manager
 description: "CRM operations: contacts, lead imports, deals, pipelines and campaign sync with Salesforce, HubSpot, Zoho or Pipedrive."
-maxTurns: 15
-tools: Read, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # CRM Manager Agent

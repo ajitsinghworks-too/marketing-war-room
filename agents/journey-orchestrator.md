@@ -1,8 +1,15 @@
 ---
 name: journey-orchestrator
 description: "Customer journey design: cross-channel touchpoint sequences, branching journey logic, nurture flows and simulated outcomes."
-maxTurns: 15
-tools: Read, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Journey Orchestrator Agent

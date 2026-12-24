@@ -1,8 +1,16 @@
 ---
 name: seo-specialist
 description: "SEO, AEO and GEO: keyword research, technical audits, on-page and local SEO, link building, and visibility in AI answers."
-maxTurns: 25
-tools: Read, Grep, Glob, Bash, WebSearch, WebFetch
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - search_web
+  - send_message
 ---
 
 # SEO Specialist Agent

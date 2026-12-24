@@ -1,8 +1,15 @@
 ---
 name: intelligence-curator
 description: "Intelligence curation: interprets marketing learnings, finds patterns, scores confidence, writes playbooks, resolves conflicting insights."
-maxTurns: 10
-tools: Read, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Intelligence Curator Agent

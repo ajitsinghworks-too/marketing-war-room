@@ -1,6 +1,6 @@
 # Marketing War Room (`marketing-war-room`)
 
-A modular, self-routing **24-specialist marketing agency plugin** led by **Bora** (Chief Strategist & Agency Lead), backed by 11 auto-triggered skills, 24 specialist agent definitions, and 108 Python audit, simulation, and execution scripts.
+A modular, self-routing **24-specialist marketing agency plugin** led by **Bora** (Chief Strategist & Agency Lead), backed by 11 auto-triggered skills, 24 specialist agent definitions, and 100+ Python audit, simulation, and execution scripts.
 
 Ask any marketing question in plain English—the right specialist skill activates automatically (`mwr-strategy`, `mwr-growth`, `mwr-creative`, `mwr-analytics`, `mwr-launch`, `mwr-learn`), or **`mwr-party`** convenes a live, human-like agency war room where the specialists debate, clash, and sharpen decisions with you.
 
@@ -88,6 +88,11 @@ Supports `antigravity`, `claude`, `cursor`, `codex`, or `all`, in either `global
   ```
 
 Then start a **new conversation** so your AI host loads the skills.
+
+### Use on Antigravity Mobile (Android, iOS & iPadOS)
+1. **Marketplace *(recommended once published)*:** Open **Plugins → Browse** under **Remote** (or a paired computer), tap **Marketing War Room → Add**, and invoke skills with `/` in the mobile composer. Deep link: `antigravity://plugin/marketing-war-room`.
+2. **Remote Agents (GitHub repo):** On Antigravity Mobile or Web (`antigravity.google.com`) with a personal Google Account, create a **Remote** project attached to `ajitsinghworks-too/marketing-war-room`.
+3. **Desktop + Remote Control:** Install locally on your computer (`./install.sh antigravity global` or `.\install.ps1 -TargetHost antigravity -Scope global`), pair your phone in Antigravity Mobile, and use the installed skills with `/`.
 
 ---
 

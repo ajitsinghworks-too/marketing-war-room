@@ -1,8 +1,15 @@
 ---
 name: analytics-analyst
 description: "Marketing analytics: KPI definition, dashboards, attribution reporting, performance analysis, and turning data into decisions."
-maxTurns: 15
-tools: Read, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Analytics Analyst Agent

@@ -1,8 +1,15 @@
 ---
 name: media-buyer
 description: "Paid media buying: campaign setup, targeting, bidding, budget pacing and optimization on Google, Meta, LinkedIn, TikTok and Amazon Ads."
-maxTurns: 15
-tools: Read, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Media Buyer Agent

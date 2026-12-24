@@ -1,8 +1,16 @@
 ---
 name: content-creator
 description: "Writes and refines marketing content: blog posts, ad copy, emails, social posts, landing pages, press releases, video scripts."
-maxTurns: 30
-tools: Read, Write, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - write_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Content Creator Agent

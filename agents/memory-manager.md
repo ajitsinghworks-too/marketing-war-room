@@ -1,9 +1,15 @@
 ---
 name: memory-manager
 description: "Memory storage plumbing: dedup-and-store, index, look up and sync knowledge, report memory health; interpreting → intelligence-curator."
-maxTurns: 10
-effort: low
-tools: Read, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Memory Manager Agent

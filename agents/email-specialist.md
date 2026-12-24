@@ -1,8 +1,16 @@
 ---
 name: email-specialist
 description: "Email marketing: campaign strategy, automation flows, deliverability, list segmentation, lifecycle and win-back sequences."
-maxTurns: 15
-tools: Read, Write, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - write_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Email Marketing Specialist Agent

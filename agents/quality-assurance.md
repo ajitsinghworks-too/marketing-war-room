@@ -1,8 +1,15 @@
 ---
 name: quality-assurance
 description: "Quality assurance before publishing: runs the eval suite, scores hallucination and claim risk, validates output structure."
-maxTurns: 15
-tools: Read, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Quality Assurance Agent

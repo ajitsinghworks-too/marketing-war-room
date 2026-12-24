@@ -1,8 +1,15 @@
 ---
 name: cro-specialist
 description: "Conversion rate optimization (CRO): landing page audits, A/B test design, forms, pricing pages, checkout flows, significance math."
-maxTurns: 15
-tools: Read, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # CRO Specialist Agent

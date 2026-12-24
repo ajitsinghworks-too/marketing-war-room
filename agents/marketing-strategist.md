@@ -1,8 +1,15 @@
 ---
 name: marketing-strategist
 description: "Marketing strategy: campaign plans, budget allocation, go-to-market, positioning, channel mix and funnel design."
-maxTurns: 20
-tools: Read, Grep, Glob, Bash
+mainAgent: true
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Marketing Strategist Agent

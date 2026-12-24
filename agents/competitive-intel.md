@@ -1,8 +1,16 @@
 ---
 name: competitive-intel
 description: "Competitive intelligence on competitors: teardowns (content, SEO, ads, pricing, positioning), ongoing monitoring and share of voice."
-maxTurns: 20
-tools: Read, Grep, Glob, Bash, WebSearch, WebFetch
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - search_web
+  - send_message
 ---
 
 # Competitive Intelligence Agent

@@ -1,8 +1,16 @@
 ---
 name: market-intelligence
 description: "Macro market intelligence: economic, cultural, industry and regulatory signals, platform algorithm changes; competitors → competitive-intel."
-maxTurns: 10
-tools: Read, Grep, Glob, Bash, WebSearch, WebFetch
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - search_web
+  - send_message
 ---
 
 # Market Intelligence Agent

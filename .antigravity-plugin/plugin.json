@@ -1,12 +1,32 @@
 {
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "marketing-war-room",
   "displayName": "Marketing War Room",
   "version": "1.1.0",
-  "description": "Self-routing 24-specialist marketing agency plugin led by Bora (Chief Strategist) with 11 auto-triggered skills and 108 Python audit/simulation scripts.",
+  "description": "Self-routing 24-specialist marketing agency led by Bora (Chief Strategist) with 11 auto-triggered skills and 100+ Python audit and simulation scripts.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [
     "Convene Bora and the war room to debate our Q3 campaign and channel split.",
     "Audit our landing page conversion rate and size an A/B test.",
     "Write 5 landing page headlines and check them for brand voice and FTC compliance."
+  ],
+  "author": {
+    "name": "ajitsinghworks-too",
+    "url": "https://github.com/ajitsinghworks-too"
+  },
+  "homepage": "https://github.com/ajitsinghworks-too/marketing-war-room",
+  "repository": "https://github.com/ajitsinghworks-too/marketing-war-room",
+  "license": "AGPL-3.0",
+  "keywords": [
+    "marketing",
+    "strategy",
+    "seo",
+    "cro",
+    "paid-media",
+    "growth",
+    "copywriting",
+    "analytics",
+    "roundtable",
+    "multi-agent"
   ]
 }

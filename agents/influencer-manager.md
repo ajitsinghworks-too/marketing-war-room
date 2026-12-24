@@ -1,8 +1,16 @@
 ---
 name: influencer-manager
 description: "Influencer and creator marketing: discovery, campaign briefs, FTC disclosure checks, UGC, contracts, authenticity and performance."
-maxTurns: 15
-tools: Read, Grep, Glob, Bash, WebSearch, WebFetch
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - search_web
+  - send_message
 ---
 
 # Influencer Manager Agent

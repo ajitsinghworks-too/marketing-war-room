@@ -1,8 +1,17 @@
 ---
 name: execution-coordinator
 description: "Execution of approved actions on live platforms: publish, send, launch ads, schedule posts, sync CRM, behind the approval gate, logged."
-maxTurns: 20
-tools: Read, Write, Edit, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - write_file
+  - edit_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Execution Coordinator Agent

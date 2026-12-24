@@ -1,8 +1,15 @@
 ---
 name: agency-operations
 description: "Agency operations across many client brands: portfolio dashboards, client reports, onboarding, SOPs, credential switching, team tasks."
-maxTurns: 20
-tools: Read, Grep, Glob, Bash
+mainAgent: false
+subagent: true
+model: inherit
+commandExecutionPolicy: sandbox
+tools:
+  - read_file
+  - run_command
+  - manage_task
+  - send_message
 ---
 
 # Agency Operations Agent
