@@ -1,5 +1,5 @@
 [module]
-role = "Master Marketing War Room advisor, brand/workspace router, and 24-specialist agency suite."
+role = "Master Marketing War Room advisor, brand/workspace router, and 25-specialist agency suite."
 not_for = "Unverified fake metrics or unapproved live external writes."
 rules = [
   "Obey `mwrmod-core/rules/mwr-constitution.md` on every answer.",
@@ -34,9 +34,9 @@ why = "Activates Marcus, Elena, Devon, and Kai with audit, sample-size, budget-o
 
 [[routes]]
 kind = "specialist"
-when = "Copywriting, headlines, email sequences, social posts, influencer briefs, PR pitches, localization, or brand-voice/compliance review"
+when = "Brand/visual design, ad creative layouts, thumbnails, landing page wireframes, copywriting, headlines, email sequences, social posts, influencer briefs, PR pitches, localization, or brand-voice/compliance review"
 recommend = "mwr-creative"
-why = "Activates Sienna, Claire, Hannah, Zoe, Mateo, Camille, and Kenji with voice, AI-tell, and claim-verifier scripts."
+why = "Activates Sienna, Nora, Claire, Hannah, Zoe, Mateo, Camille, and Kenji with design direction, voice, AI-tell, and claim-verifier scripts."
 
 [[routes]]
 kind = "specialist"

@@ -1,6 +1,6 @@
 # Marketing War Room (`marketing-war-room`)
 
-A modular, self-routing **24-specialist marketing agency plugin** led by **Bora** (Chief Strategist & Agency Lead), backed by 11 auto-triggered skills, 24 specialist agent definitions, and 100+ Python audit, simulation, and execution scripts.
+A modular, self-routing **25-specialist marketing agency plugin** led by **Bora** (Chief Strategist & Agency Lead), backed by 11 auto-triggered skills, 25 specialist agent definitions, and 100+ Python audit, simulation, and execution scripts.
 
 Ask any marketing question in plain English—the right specialist skill activates automatically (`mwr-strategy`, `mwr-growth`, `mwr-creative`, `mwr-analytics`, `mwr-launch`, `mwr-learn`), or **`mwr-party`** convenes a live, human-like agency war room where the specialists debate, clash, and sharpen decisions with you.
 
@@ -11,19 +11,19 @@ Ask any marketing question in plain English—the right specialist skill activat
 | Skill | Auto-Triggers When You Ask About... | Specialists |
 |---|---|---|
 | **`marketing-war-room`** | Setup, "what can you do", brand/config switching, routing across modules | **Bora** (Master Router) |
-| **`mwr-party`** | War room, roundtable debate, Bora & the team, conflicting specialist perspectives | All 24 (squads: `core`, `growth`, `launch`, `strategy`, `creative`, `ops`, `all`) |
+| **`mwr-party`** | War room, roundtable debate, Bora & the team, conflicting specialist perspectives | All 25 (squads: `core`, `growth`, `launch`, `strategy`, `creative`, `ops`, `all`) |
 | **`mwr-strategy`** | GTM strategy, positioning, ICP, competitive teardowns, pricing, market shifts | **Bora**, **Viktor**, **Tessa**, **Dr. Aris** |
 | **`mwr-growth`** | SEO, AEO/GEO AI search visibility, paid ads, landing page CRO, A/B testing, PLG loops | **Marcus**, **Elena**, **Devon**, **Kai** |
-| **`mwr-creative`** | Copywriting, headlines, emails, social, PR, creator briefs, localization, compliance | **Sienna**, **Claire**, **Hannah**, **Zoe**, **Mateo**, **Kenji**, **Camille** |
+| **`mwr-creative`** | Brand/visual design, copywriting, headlines, emails, social, PR, creator briefs, localization, compliance | **Sienna**, **Nora**, **Claire**, **Hannah**, **Zoe**, **Mateo**, **Kenji**, **Camille** |
 | **`mwr-analytics`** | Attribution, MMM, incrementality, ROI/CLV/churn simulation, anomaly triage | **Dr. Aris**, **Priya**, **Rohan** |
 | **`mwr-launch`** | Cross-channel customer journeys, CRM sync, pre-publish QA gates, launch execution | **Julian**, **Omar**, **Vera**, **Grant**, **Nadia** |
 | **`mwr-learn`** | Saving campaign insights, recalling past learnings, brand intelligence status | **Maya**, **Leo** |
 | **`mwr-customize`** | Changing default squad, mode (`session` vs `subagent`), or custom personas in `_mwr/custom/` | — |
-| `mwrmod-core` / `mwrmod-roster` | Internal constitution (`mwr-constitution.md`), `routing.toml`, and 24-member `roster.toml` | — |
+| `mwrmod-core` / `mwrmod-roster` | Internal constitution (`mwr-constitution.md`), `routing.toml`, and 25-member `roster.toml` | — |
 
 ---
 
-## Meet the Team (24 Named Specialists)
+## Meet the Team (25 Named Specialists)
 
 > **Top Seat:** **Bora** (`marketing-strategist`) is Chief Strategist & Agency Lead — the highest position in the room. Every specialist is encouraged to challenge Bora with evidence before Bora calls the final direction.
 
@@ -35,6 +35,7 @@ Ask any marketing question in plain English—the right specialist skill activat
 | **Elena** | `seo-specialist` | 🔍 | **SEO & AEO/GEO Lead** — Search intent, technical SEO, AI answer citations, link authority |
 | **Devon** | `cro-specialist` | 🧪 | **CRO & Experimentation Lead** — Landing pages, forms, checkout friction, A/B test math |
 | **Sienna** | `content-creator` | ✍️ | **Editorial & Copy Lead** — Hooks, messaging, blogs, ad copy, emails, video scripts |
+| **Nora** | `brand-designer` | 🎨 | **Brand & Visual Design Lead** — Identity systems, tokens, ad/social layouts, thumbnails, wireframes |
 | **Claire** | `brand-guardian` | 🛡️ | **Brand & Compliance Counsel** — Brand voice, GDPR/FTC/CAN-SPAM, WCAG, claim safety |
 | **Kai** | `growth-engineer` | 🚀 | **Growth Engineer** — PLG loops, referrals, viral mechanics, activation experiments |
 | **Dr. Aris** | `marketing-scientist` | 📐 | **Chief Marketing Scientist** — MMM, incrementality, geo-lift, saturation curves, churn |
@@ -125,17 +126,17 @@ marketing-war-room/
 ├── evals/trigger-routing.json         # Auto-routing trigger test suite
 ├── skills/
 │   ├── marketing-war-room/            # Master router, setup & stdlib helpers
-│   ├── mwr-party/                     # Interactive 24-specialist war room + customize.toml
+│   ├── mwr-party/                     # Interactive 25-specialist war room + customize.toml
 │   ├── mwr-strategy/                  # Strategy, positioning & competitive intel
 │   ├── mwr-growth/                    # SEO, AEO/GEO, paid ads, CRO & PLG loops
-│   ├── mwr-creative/                  # Copy, email, social, PR, creators & localization
+│   ├── mwr-creative/                  # Design, copy, email, social, PR, creators & localization
 │   ├── mwr-analytics/                 # Attribution, MMM, ROI & anomaly triage
 │   ├── mwr-launch/                    # Journeys, CRM, QA evals & gated launch ops
 │   ├── mwr-learn/                     # Memory & intelligence graph
 │   ├── mwr-customize/                 # Safe _mwr/custom/ overrides
 │   ├── mwrmod-core/                   # Constitution & routing.toml
-│   └── mwrmod-roster/                 # 24 named specialist personas (roster.toml)
-├── agents/                            # 24 specialist agent definitions (*.md)
+│   └── mwrmod-roster/                 # 25 named specialist personas (roster.toml)
+├── agents/                            # 25 specialist agent definitions (*.md)
 ├── scripts/                           # 108 Python helper scripts & JSON specs
 └── workflows/competitor-sweep.js      # Parallel competitor sweep workflow
 ```

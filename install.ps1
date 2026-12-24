@@ -2,7 +2,7 @@
 .SYNOPSIS
     One-command installer for Marketing War Room (`marketing-war-room`).
 .DESCRIPTION
-    Installs `marketing-war-room` (all skills, 24 agents, 108 scripts, and manifests)
+    Installs `marketing-war-room` (all skills, 25 agents, 100+ scripts, and manifests)
     for Antigravity, Claude Code, Cursor, or Codex - globally or into a project.
 .EXAMPLE
     .\install.ps1

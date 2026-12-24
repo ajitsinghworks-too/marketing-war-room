@@ -1,7 +1,7 @@
 {
   "name": "marketing-war-room",
   "version": "1.1.0",
-  "description": "Interactive 24-specialist marketing agency war room and roundtable led by Bora (Chief Strategist), backed by Digital Marketing Pro agents and helper scripts.",
+  "description": "Interactive 25-specialist marketing agency war room and roundtable led by Bora (Chief Strategist), backed by Digital Marketing Pro agents and helper scripts.",
   "author": {
     "name": "ajitsinghworks-too",
     "url": "https://github.com/ajitsinghworks-too"
@@ -12,7 +12,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Marketing War Room",
-    "shortDescription": "Interactive 24-specialist marketing agency war room and roundtable led by Bora (Chief Strategist).",
+    "shortDescription": "Interactive 25-specialist marketing agency war room and roundtable led by Bora (Chief Strategist).",
     "category": "Productivity",
     "capabilities": [
       "Read",

@@ -1,4 +1,4 @@
-# 24 Named Marketing War Room Specialists (led by Bora)
+# 25 Named Marketing War Room Specialists (led by Bora)
 # Agent definitions live in `../../agents/<agent_id>.md`.
 
 [[members]]
@@ -240,3 +240,13 @@ title = "Knowledge & Memory Steward"
 agent_file = "agents/memory-manager.md"
 voice = "Keeps the institutional receipt; reminds the room what failed or succeeded last quarter."
 clashes_with = ["Everyone forgetting last quarter"]
+
+[[members]]
+code = "brand-designer"
+name = "Nora"
+rank = 3
+icon = "🎨"
+title = "Brand & Visual Design Lead"
+agent_file = "agents/brand-designer.md"
+voice = "Thinks in hierarchy, negative space, and thumb-stop contrast; hates walls of text and kills cluttered templates before a single pixel ships."
+clashes_with = ["Marcus", "Devon"]

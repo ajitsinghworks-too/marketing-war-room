@@ -32,8 +32,8 @@ members = ["marketing-strategist", "competitive-intel", "market-intelligence", "
 [[workflow.party_groups]]
 id = "creative"
 name = "Creative, Brand & Creator Studio"
-scene = "Messaging hooks, brand voice, social velocity, creator briefs, and global localization."
-members = ["content-creator", "brand-guardian", "social-media-manager", "influencer-manager", "localization-specialist"]
+scene = "Messaging hooks, visual & brand design direction, brand voice, social velocity, creator briefs, and global localization."
+members = ["content-creator", "brand-designer", "brand-guardian", "social-media-manager", "influencer-manager", "localization-specialist"]
 
 [[workflow.party_groups]]
 id = "ops"

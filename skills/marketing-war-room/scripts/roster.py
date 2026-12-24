@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Resolve the 24 named Marketing War Room specialists and squad presets."""
+"""Resolve the 25 named Marketing War Room specialists and squad presets."""
 
 from __future__ import annotations
 
@@ -65,7 +65,7 @@ def main() -> None:
     if squad_id == "all":
         seated = list(members.values())
         scene = "All-hands agency review led by Bora. Spotlight 5-6 relevant specialists per round."
-        squad_name = "All-Hands War Room (24 Specialists)"
+        squad_name = "All-Hands War Room (25 Specialists)"
     elif squad_id in groups:
         grp = groups[squad_id]
         seated = [members[c] for c in grp.get("members", []) if c in members]
