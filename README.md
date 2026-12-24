@@ -91,9 +91,9 @@ Supports `antigravity`, `claude`, `cursor`, `codex`, or `all`, in either `global
 Then start a **new conversation** so your AI host loads the skills.
 
 ### Use on Antigravity Mobile (Android, iOS & iPadOS)
-1. **Marketplace *(recommended once published)*:** Open **Plugins → Browse** under **Remote** (or a paired computer), tap **Marketing War Room → Add**, and invoke skills with `/` in the mobile composer. Deep link: `antigravity://plugin/marketing-war-room`.
-2. **Remote Agents (GitHub repo):** On Antigravity Mobile or Web (`antigravity.google.com`) with a personal Google Account, create a **Remote** project attached to `ajitsinghworks-too/marketing-war-room`.
-3. **Desktop + Remote Control:** Install locally on your computer (`./install.sh antigravity global` or `.\install.ps1 -TargetHost antigravity -Scope global`), pair your phone in Antigravity Mobile, and use the installed skills with `/`.
+1. **Marketplace *(when listed)*:** Open **Settings → Manage plugins** (Android) or **Settings → Plugins** (iOS/iPadOS) → **Browse** under **Remote** (or a paired computer), tap **Marketing War Room → Add**, and invoke skills with `/` in the mobile composer. Deep link: `antigravity://plugin/marketing-war-room`.
+2. **Remote Agents (GitHub repo — works today):** On Antigravity Mobile or Web (`antigravity.google.com`) with a personal Google Account, create a **Remote** project attached to `ajitsinghworks-too/marketing-war-room`.
+3. **Desktop + Remote Control (works today):** Install once on your computer (`agy plugin install https://github.com/ajitsinghworks-too/marketing-war-room`, `./install.sh antigravity global`, or `.\install.ps1 -TargetHost antigravity -Scope global`), pair your phone in Antigravity Mobile, and use the installed skills with `/`.
 
 ---
 
